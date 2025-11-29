@@ -1,0 +1,6 @@
+constraint_id,type,value,description
+C1,max_distance_km,50.0,Max donor-to-recipient distance
+C2,max_perishable_time_hrs,48.0,Max transit time for perishables
+C3,min_vehicle_capacity,20.0,Min load to justify dispatch
+C4,max_cost_per_kg,0.15,Max transportation cost per kg
+C5,priority_threshold,3.0,Min priority for urgent deliveries

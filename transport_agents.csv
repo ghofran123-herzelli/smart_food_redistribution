@@ -1,0 +1,11 @@
+id,vehicle_type,capacity_kg,base_location,cost_per_km,speed_kmh,perishable_allowed
+T1,refrigerated_van,200,"36.827137,10.172966",0.2,50,True
+T2,refrigerated_van,200,"36.752548,10.216917",0.26,40,True
+T3,refrigerated_van,200,"36.705959,10.143728",0.36,50,True
+T4,refrigerated_van,200,"36.832253,10.254614",0.26,60,True
+T5,pickup_truck,100,"36.744642,10.247294",0.37,60,False
+T6,pickup_truck,100,"36.705959,10.143728",0.12,60,False
+T7,pickup_truck,100,"36.791885,10.124965",0.42,40,False
+T8,motorcycle,20,"36.784523,10.155574",0.18,60,False
+T9,motorcycle,20,"36.746558,10.120200",0.16,40,False
+T10,motorcycle,20,"36.767319,10.118549",0.29,40,False

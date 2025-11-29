@@ -1,0 +1,31 @@
+id,name,type,location,avg_donation_kg_week,donation_frequency
+D1,Laurent et Fils,supermarket,"36.827885,10.105002",80,2
+D2,Moulin,supermarket,"36.744642,10.247294",183,6
+D3,Joly Gallet SA,supermarket,"36.878436,10.117388",118,1
+D4,Maury S.A.R.L.,supermarket,"36.705959,10.143728",139,5
+D5,Martinez SA,supermarket,"36.705307,10.139768",176,6
+D6,Rey Bodin S.A.S.,supermarket,"36.808988,10.144088",160,3
+D7,Guilbert S.A.,supermarket,"36.861886,10.101300",50,6
+D8,Vasseur,supermarket,"36.784523,10.155574",65,7
+D9,Pruvost,supermarket,"36.767319,10.118549",34,3
+D10,Robert,supermarket,"36.869499,10.220745",21,6
+D11,Rocher Briand SARL,restaurant,"36.791885,10.124965",106,1
+D12,Meyer,restaurant,"36.810408,10.265881",168,7
+D13,Ledoux Marques SA,restaurant,"36.772327,10.138458",27,1
+D14,Gillet SA,restaurant,"36.832253,10.254614",30,7
+D15,Barre,restaurant,"36.746558,10.120200",81,4
+D16,Bertrand,restaurant,"36.827137,10.172966",104,3
+D17,Regnier,restaurant,"36.741901,10.153396",184,6
+D18,Hoareau SA,restaurant,"36.714281,10.226996",146,6
+D19,Techer,restaurant,"36.748962,10.192452",79,6
+D20,Verdier,restaurant,"36.837632,10.143923",93,7
+D21,Fischer Muller SA,restaurant,"36.853663,10.111188",18,7
+D22,Leleu Charpentier SA,restaurant,"36.763091,10.153548",64,5
+D23,Roussel Gillet SARL,restaurant,"36.875274,10.162936",177,4
+D24,Bousquet,restaurant,"36.779126,10.282910",127,2
+D25,Goncalves,restaurant,"36.752976,10.149326",153,5
+D26,Household_26,household,"36.752548,10.216917",17,3
+D27,Household_27,household,"36.743864,10.299508",20,1
+D28,Household_28,household,"36.851156,10.272221",9,6
+D29,Household_29,household,"36.731996,10.236096",7,4
+D30,Household_30,household,"36.776324,10.299224",13,5
